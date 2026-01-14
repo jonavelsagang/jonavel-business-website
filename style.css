@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", Arial, sans-serif;
+}
+
+body {
+    background-color: white; /* light pink background */
+}
+
+.container {
+    display: grid;
+    grid-template-areas:
+        "header header"
+        "sidebar content"
+        "footer footer";
+    grid-template-columns: 1fr 3fr;
+    gap: 12px;
+    padding: 12px;
+}
+
+/* 🌸 Header */
+.header {
+    grid-area: header;
+    background-color: #f78fb3; /* pink */
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+/* 🌷 Sidebar */
+.sidebar {
+    grid-area: sidebar;
+    background-color: #fcd5ce; /* soft peach */
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.sidebar h3 {
+    color: #c44569;
+}
+
+.sidebar li {
+    margin-bottom: 8px;
+}
+
+/* 🌼 Content */
+.content {
+    grid-area: content;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.content h2 {
+    color: #c44569;
+}
+
+/* 💖 Footer */
+.footer {
+    grid-area: footer;
+    background-color: #c44569; /* deep pink */
+    color: white;
+    text-align: center;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+    .container {
+        grid-template-areas:
+            "header"
+            "content"
+            "sidebar"
+            "footer";
+        grid-template-columns: 1fr;
+    }
+}
+
+hr {
+    margin: 20px 0;
+    border: none;
+    height: 2px;
+    background-color: #f3a5c1;
+}
+
+/* 🌸 Cards */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.card {
+    background-color: #fff0f5;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.card h3 {
+    color: #c44569;
+    margin-bottom: 8px;
+}
+
+/* 🧱 Section spacing fix */
+.section {
+    margin-bottom: 30px;
+}
+
+/* 🧩 Cards fix */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 15px;
+}
+
+/* 💬 Testimonials fix */
+.testimonial {
+    background-color: #fff0f5;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 10px;
+    font-style: italic;
+}
+.content a {
+    color: #c44569;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.content a:hover {
+    text-decoration: underline;
+}
